@@ -11,7 +11,7 @@ import { Appointment } from './pages/Appointment'
 import { Navbar } from './components/Navbar'
 import { SpecialityMenu } from './components/SpecialityMenu'
 import { Footer } from './components/Footer'
-import { ToastContainer, toast } from 'react-toastify';
+import { ToastContainer } from 'react-toastify';
 import AiPage from './pages/AiPage'
 // import { Test } from './pages/Test'
 

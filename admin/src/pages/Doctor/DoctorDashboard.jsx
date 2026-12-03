@@ -1,6 +1,5 @@
 import React from "react";
 import { useContext } from "react";
-import { useState } from "react";
 import { DoctorContext } from "../../context/DoctorContext";
 import { useEffect } from "react";
 import { assets } from "../../assets/assets";
@@ -8,7 +7,7 @@ import { AppContext } from "../../context/AppContext";
 
 const DoctorDashboard = () => {
   const { currency, slotDateFormat } = useContext(AppContext);
-  const { getDashData, setDashData, dashData, dToken, completeAppointment, cancelAppointment } =
+  const { getDashData, dashData, dToken, completeAppointment, cancelAppointment } =
     useContext(DoctorContext);
 
   useEffect(() => {
